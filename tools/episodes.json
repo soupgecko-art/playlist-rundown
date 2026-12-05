@@ -320,5 +320,43 @@
       "The Wolf Of All Streets: The Daily Wolf | Bitcoin just broke something"
     ],
     "published": "2026-12-04T13:24:24.870889+00:00"
+  },
+  "2026-12-05": {
+    "title": "The trillion-dollar AI race, the debt behind it, and the people building the future",
+    "summary": "Nine podcasts spanning 9 hours and 20 minutes. Maya and Theo explore Anthropic’s financials, Michael Cembalest’s warnings about the AI spending boom, Amazon’s open-weight model, OpenAI’s product decisions, Brendan McCafferty’s seven-day startup prototype, Kazakhstan’s technology ambitions, Ezra Klein’s physical-world bottlenecks, Sri Kosuri’s scientific-method question, and public cryptography resilience. Plus The Economist’s stories on generational fortunes and Colombian pirarucu. Headlines: 0:00–4:02; deeper conversations follow.",
+    "shows": [
+      "Latent Space: The AI Engineer Podcast: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network: TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+      "Unchained: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains",
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: Bezos Is Back With America’s Best Open AI Model",
+      "The Edge of Show: How This Hollywood Producer Used Cursor to Build an AI Startup in One Week  | Brendan McCafferty",
+      "The Every Podcast: How OpenAI Decides What to Ship",
+      "The Intelligence from The Economist: Steppe ahead: Kazakhstan’s AI push",
+      "Odd Lots: Ezra Klein on Bottlenecks and the AI Boom",
+      "The Diary Of A CEO with Steven Bartlett: Are You Ready For The AI Financial Meltdown Coming In 2027?"
+    ],
+    "published": "2026-12-05T05:55:51.254885+00:00"
+  },
+  "2026-12-05-afternoon": {
+    "title": "Bitcoin's security scare, Nvidia's return, and the secrets of wealth",
+    "summary": "Fifteen podcasts spanning 11 hours and 54 minutes. Maya and Theo explore the market's cryptography anxiety, the public security and governance response, Nvidia’s political predicament, Ode’s ambition for a trillion-dollar AI services business, gold and crypto lending, the three deals behind Warren Buffett’s fortune, and Bret Beheim on inequality and cultural change. Headlines: 0:00–3:56; deeper conversations follow.",
+    "shows": [
+      "Bankless: ROLLUP: Crypto Out of Time? | The NSA’s AI Warning | Crypto’s Race to Quantum Security | Elizabeth Warren Returns",
+      "All-In with Chamath, Jason, Sacks & Friedberg: Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "Planet Money: How Warren Buffett actually got rich ",
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: What the NSA’s Warning About AI and Encryption Actually Means",
+      "Latent Space: The AI Engineer Podcast: Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "CRYPTO 101: BREAKING NEWS: Did AI Just BREAK Bitcoin? The Quantum Scare Behind the Crash",
+      "Bankless: How NEAR Is Preparing for a Post-Quantum World | Illia Polosukhin",
+      "Wealthion - Be Financially Resilient: Gold Could Gain $500 in Weeks If Fed Hike Fears Fade | Trey Reik",
+      "The Wolf Of All Streets: The Daily Wolf | Bitcoin holders just lost more money than ever before.",
+      "Unchained: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP",
+      "Nature Podcast: What’s going on with AI and Internet encryption?",
+      "The Rollup: He Hacked The US Government At 16 Without AI (Here’s What Comes Next)",
+      "The Dissenter: #1341 Bret Beheim: Wealth Inequality in Subsistence Societies, and Cultural Change",
+      "Milk Road Crypto: How Crypto Investors Are Accessing Cash Without Selling (Even During a Crash)",
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: Why OpenAI and Anthropic Must Release Their Secret Models"
+    ],
+    "published": "2026-12-05T05:55:52.254885+00:00"
   }
 }
