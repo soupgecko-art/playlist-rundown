@@ -358,5 +358,17 @@
       "The AI Daily Brief: Artificial Intelligence News and Analysis: Why OpenAI and Anthropic Must Release Their Secret Models"
     ],
     "published": "2026-12-05T05:55:52.254885+00:00"
+  },
+  "2026-12-07": {
+    "title": "AI, Bitcoin and the New Bottleneck (7 Dec 2026)",
+    "summary": "Maya and Theo unpack the November outages and Mikko Hypponen's cybersecurity forecast, examine Brandon Black's account of Bitcoin's resilience, tour the alphaXiv team's top AI research picks before NeurIPS in Sydney, and explore why forward deployed engineers are suddenly in such demand. Five shows, one recurring question: when building gets faster, what becomes the bottleneck? Headlines: 0:00–1:15; deeper conversations follow.",
+    "shows": [
+      "TED Talks Daily: AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+      "TFTC: A Bitcoin Podcast: #817: Bitcoin Survived the AI Attack Wave with Brandon Black",
+      "Latent Space: The AI Engineer Podcast: Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "The Jordan Harbinger Show: 1425: Hacks & Outages | Out of the Loop",
+      "Lenny's Podcast: Product | Career | Growth: Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)"
+    ],
+    "published": "2026-12-06T13:53:54.410108+00:00"
   }
 }
