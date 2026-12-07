@@ -376,5 +376,39 @@
     "summary": "In this standalone solo edition, Theo looks at the shutdown of AI app builder Anything and contrasts it with a teacher's offline interactive science simulations. He explores the hidden costs of software ownership, local AI and maintenance, then connects the question of lasting value to the weekend's cryptography, Nvidia, crypto and market news. A historical editorial edition based on the December 7, 2026 news slate, published December 8. Headlines: 0:00–6:02; deeper conversations follow.",
     "shows": [],
     "published": "2026-12-07T14:27:29.511305+00:00"
+  },
+  "2026-12-08-markets": {
+    "title": "When the foundations move: Bitcoin, markets and the price of oil",
+    "summary": "Maya and Theo separate the AI cryptography headlines from the underlying science, examine the new tokenized-stock and exchange infrastructure, connect oil and dollar finance, and revisit the surprising Australian housing market. Eleven shows, with market views attributed to their speakers. Headlines: 0:00–1:14; deeper conversations follow.",
+    "shows": [
+      "Empire: The Little-Known Company Behind 90% of Tokenized Stocks | Yoshi Yokokawa",
+      "The Intelligence from The Economist: Cryptonite: has AI cracked bitcoin?",
+      "Bankless: From FTX Losses to CFTC Approval: Backpack's Comeback Story | Armani Ferrante",
+      "The Modern Market Show: Nvidia’s Filing Delay Fuels Debate Over AI Stock Valuations",
+      "Odd Lots: Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "How We Got Here with NLW: How Oil Still Runs the World",
+      "Data Science at Home: AI didn't break encryption. Here's what it actually did (Ep. 326)",
+      "The Elephant In The Room Property Podcast | Inside Australian Real Estate: Louis Christopher: What Could Surprise the Housing Market in 2027?",
+      "Navigating Bitcoin's Noise: EP68 New Money, Old Power - Rewiring the Global Dollar System with Matt Dines",
+      "a16z Frontier show: P vs. NP and the five possible worlds of computing (ft. Tim Roughgarden)",
+      "Natalie Brunell's Coin Stories: News Block: Quantum Panic of 2026 — Is Your Bitcoin Safe?"
+    ],
+    "published": "2026-12-07T15:23:32.602666+00:00"
+  },
+  "2026-12-08-mind": {
+    "title": "The things that make us human: attention, luck, relationships and creativity",
+    "summary": "Maya and Theo explore attention and creativity, AI and human agency, luck, emotional regulation, gratitude, the psychology of ownership, LEGO?s remarkable turnaround, and Pierce Brown?s creative process. Nine shows, from neuroscience to fiction. Headlines: 0:00–1:15; deeper conversations follow.",
+    "shows": [
+      "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas: Ask Me Anything | December 2026",
+      "Huberman Lab: Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "Inner Cosmos with David Eagleman: Ep179 \"Will AI Become an Autocomplete for Life?\" with Brendan McCord",
+      "The Diary Of A CEO with Steven Bartlett: Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+      "10% Happier with Dan Harris: The Science of Emotional Regulation: How To Calm Down, Feel Secure, and Reparent Yourself | Marisa G. Franco",
+      "The Happiness Lab with Dr. Laurie Santos: Why Owning Things Feels Different in a Digital World with Dr. Carey Morewedge",
+      "Relationship Advice: Don't Let the Hard Moments Overshadow the Good Ones",
+      "Acquired: LEGO",
+      "Modern Wisdom: Red Rising: An Excessive Deep Dive With The Author - Pierce Brown - #1186"
+    ],
+    "published": "2026-12-07T15:23:33.602666+00:00"
   }
 }
