@@ -15,7 +15,19 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
-<lastBuildDate>Sun, 06 Dec 2026 13:53:55 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 14:27:30 +0000</lastBuildDate>
+<item>
+<title>Can an AI-built app survive its provider? | Theo solo</title>
+<description>In this standalone solo edition, Theo looks at the shutdown of AI app builder Anything and contrasts it with a teacher&#x27;s offline interactive science simulations. He explores the hidden costs of software ownership, local AI and maintenance, then connects the question of lasting value to the weekend&#x27;s cryptography, Nvidia, crypto and market news. A historical editorial edition based on the December 7, 2026 news slate, published December 8. Headlines: 0:00–6:02; deeper conversations follow.</description>
+<content:encoded><![CDATA[<p>In this standalone solo edition, Theo looks at the shutdown of AI app builder Anything and contrasts it with a teacher&#x27;s offline interactive science simulations. He explores the hidden costs of software ownership, local AI and maintenance, then connects the question of lasting value to the weekend&#x27;s cryptography, Nvidia, crypto and market news. A historical editorial edition based on the December 7, 2026 news slate, published December 8. Headlines: 0:00–6:02; deeper conversations follow.</p>]]></content:encoded>
+<itunes:summary>In this standalone solo edition, Theo looks at the shutdown of AI app builder Anything and contrasts it with a teacher&#x27;s offline interactive science simulations. He explores the hidden costs of software ownership, local AI and maintenance, then connects the question of lasting value to the weekend&#x27;s cryptography, Nvidia, crypto and market news. A historical editorial edition based on the December 7, 2026 news slate, published December 8. Headlines: 0:00–6:02; deeper conversations follow.</itunes:summary>
+<enclosure url="https://soupgecko-art.github.io/playlist-rundown/episodes/playlist-rundown-2026-12-08-theo.mp3" length="18516717" type="audio/mpeg"/>
+<guid isPermaLink="false">playlist-rundown-2026-12-08-theo</guid>
+<pubDate>Mon, 07 Dec 2026 14:27:29 +0000</pubDate>
+<itunes:duration>1542</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>AI, Bitcoin and the New Bottleneck (7 Dec 2026)</title>
 <description>Maya and Theo unpack the November outages and Mikko Hypponen&#x27;s cybersecurity forecast, examine Brandon Black&#x27;s account of Bitcoin&#x27;s resilience, tour the alphaXiv team&#x27;s top AI research picks before NeurIPS in Sydney, and explore why forward deployed engineers are suddenly in such demand. Five shows, one recurring question: when building gets faster, what becomes the bottleneck? Headlines: 0:00–1:15; deeper conversations follow.
