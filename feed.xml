@@ -15,7 +15,19 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
-<lastBuildDate>Fri, 11 Dec 2026 09:34:52 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:53:37 +0000</lastBuildDate>
+<item>
+<title>GPT-6.3 Astra is fast. Do you get your evening back?</title>
+<description>Maya follows GPT-6.3 Astra from a game developer&#x27;s leaderboard bug to a team facing 26 proposed code changes in 20 minutes. How much work is left for the reviewer? Plus Anthropic in index funds, Polymarket and Coinbase, and a one-minute test for podcast audio. Headlines: 0:00–0:53; deeper conversations follow.</description>
+<content:encoded><![CDATA[<p>Maya follows GPT-6.3 Astra from a game developer&#x27;s leaderboard bug to a team facing 26 proposed code changes in 20 minutes. How much work is left for the reviewer? Plus Anthropic in index funds, Polymarket and Coinbase, and a one-minute test for podcast audio. Headlines: 0:00–0:53; deeper conversations follow.</p>]]></content:encoded>
+<itunes:summary>Maya follows GPT-6.3 Astra from a game developer&#x27;s leaderboard bug to a team facing 26 proposed code changes in 20 minutes. How much work is left for the reviewer? Plus Anthropic in index funds, Polymarket and Coinbase, and a one-minute test for podcast audio. Headlines: 0:00–0:53; deeper conversations follow.</itunes:summary>
+<enclosure url="https://soupgecko-art.github.io/playlist-rundown/episodes/playlist-rundown-2026-12-12-maya.mp3" length="11422413" type="audio/mpeg"/>
+<guid isPermaLink="false">playlist-rundown-2026-12-12-maya</guid>
+<pubDate>Sat, 12 Dec 2026 12:53:37 +0000</pubDate>
+<itunes:duration>951</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Can AI Money Build Homes in San Francisco?</title>
 <description>Maya examines Australia&#x27;s budget update, US inflation and the market selloff, Bitcoin fund custody, contrasting AI safety bets, and the San Francisco Housing Catalyst Fund backed by OpenAI and Anthropic. Can financing and housing reform turn ambitious pledges into completed homes? Original editorial episode, 11 December 2026. Headlines: 0:00–0:36; deeper conversations follow.</description>
