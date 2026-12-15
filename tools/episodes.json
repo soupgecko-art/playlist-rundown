@@ -571,5 +571,26 @@
     "summary": "Steve Way directs a video edit by voice in OpenAI’s launch film. Maya asks what it would take to rely on Skydive for a working day. Plus Gemini Agent in Australia, Claude’s phone widgets, the cost of Woolworths’ disruption, AI in government, US stablecoin licences and Strategy’s share buybacks. Original editorial episode, 15 December 2026. Headlines: 0:00–6:53; deeper conversations follow.",
     "shows": [],
     "published": "2026-12-14T20:45:45.599453+00:00"
+  },
+  "2026-12-15-evening-auto": {
+    "title": "Can a $200 AI Subscription Build a Whole City?",
+    "summary": "One developer says he built a game in a single shot. Another spent four and a half hours coaching the model. Maya and Theo compare what each developer counted, then ask why a private connection using ML-KEM still leaves a question about identity and what might bring buyers back to Bitcoin. Lorena Allam describes what truth-listening looks like on Country. Daymond John explains why he turned down a credit line of over a billion dollars and still regrets losing a sponge.\n\nWorth hearing in full\nReThinking - The art of pitching ideas with Daymond John\nStart around 40:00. Hear Daymond John put a price on twenty years of his time, then try Adam Grant’s pitch challenges on the spot. https://shows.acast.com/rethinking/episodes/the-art-of-pitching-ideas-with-daymond-john\n\nHow We Got Here with NLW - How Secret Codes Hold Up the World (and Why AI is Shaking Them)\nStart around 24:00. Hear why Martin Hellman presented his students’ work himself and how a public maths challenge outran its timetable. https://podcasters.spotify.com/pod/show/howwegotherenlw/episodes/How-Secret-Codes-Hold-Up-the-World-and-Why-AI-is-Shaking-Them-e3u6g7e Headlines: 0:00–1:24; deeper conversations follow.",
+    "shows": [
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: How GPT-6.3 Astra Changes What You Can Build With AI",
+      "How We Got Here with NLW: How Secret Codes Hold Up the World (and Why AI is Shaking Them)",
+      "Decrypt News: FOMO HOUR - Bitcoin Slips 2% to $46,900 After First Green Weekly Close in 10 Weeks",
+      "ReThinking: The art of pitching ideas with Daymond John",
+      "The Foundr Podcast with Nathan Chan: 738: (Solo) The Secret Season When Ads Are Cheap",
+      "The Wolf Of All Streets: Bitcoin Is Stuck While The AI Bubble Starts To CRACK",
+      "CoinDesk Podcast Network: Will the Banks Break First? Sergey Nazarov on Race to Post-Quantum",
+      "Odd Lots: Lina Khan on the Right Way to Regulate AI",
+      "The Modern Market Show: OpenAI’s Astra Tests How Much Work an AI Subscription Buys",
+      "Milk Road Crypto: Crypto Has 6 Months to Save Itself",
+      "Full Story: Lorena Allam on truth-telling, treaty and the real work ahead for Australia",
+      "Unsupervised Learning with Jacob Effron: Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "Wealthion - Be Financially Resilient: Sitting Out the Sell-Off Means Missing the Rebound | Albert Lu",
+      "Bankless: DeFi Vaults Are Back. What Changed? | Derive CEO Nick Foster and KoolKrypto"
+    ],
+    "published": "2026-12-15T10:00:22.952356+00:00"
   }
 }
