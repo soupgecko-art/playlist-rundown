@@ -15,7 +15,19 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
-<lastBuildDate>Mon, 21 Dec 2026 10:09:50 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:40:01 +0000</lastBuildDate>
+<item>
+<title>Who Gets a Head Start With OpenAI’s GPT-Ada?</title>
+<description>OpenAI’s Voyager programme gives selected teams early access to GPT-Ada. Would a chip designer like Tenstorrent get the same chance as AMD? Maya follows an editable wooden duck, the experimental JavaScript engine JillClimb and a galaxy in the Hubble Deep Field to see what outsiders can do with the results. Plus an AI wedding, Google’s Antigravity Agent View, Strategy’s bitcoin purchase and the Korean won stablecoin that Kakao Pay and Coinbase are exploring. Original editorial episode, 22 December 2026.</description>
+<content:encoded><![CDATA[<p>OpenAI’s Voyager programme gives selected teams early access to GPT-Ada. Would a chip designer like Tenstorrent get the same chance as AMD? Maya follows an editable wooden duck, the experimental JavaScript engine JillClimb and a galaxy in the Hubble Deep Field to see what outsiders can do with the results. Plus an AI wedding, Google’s Antigravity Agent View, Strategy’s bitcoin purchase and the Korean won stablecoin that Kakao Pay and Coinbase are exploring. Original editorial episode, 22 December 2026.</p>]]></content:encoded>
+<itunes:summary>OpenAI’s Voyager programme gives selected teams early access to GPT-Ada. Would a chip designer like Tenstorrent get the same chance as AMD? Maya follows an editable wooden duck, the experimental JavaScript engine JillClimb and a galaxy in the Hubble Deep Field to see what outsiders can do with the results. Plus an AI wedding, Google’s Antigravity Agent View, Strategy’s bitcoin purchase and the Korean won stablecoin that Kakao Pay and Coinbase are exploring. Original editorial episode, 22 December 2026.</itunes:summary>
+<enclosure url="https://soupgecko-art.github.io/playlist-rundown/episodes/playlist-rundown-2026-12-22-morning-maya.mp3" length="14745069" type="audio/mpeg"/>
+<guid isPermaLink="false">playlist-rundown-2026-12-22-morning-maya</guid>
+<pubDate>Mon, 21 Dec 2026 20:40:00 +0000</pubDate>
+<itunes:duration>1228</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Who Checks the Work When Claude Writes the Code?</title>
 <description>A builder catches two overlapping time entries. A family business discovers that 31 jobs passed a code review that checked absolutely nothing. And at Anthropic, Boris Cherny goes looking for the person who built a feature he loves. Maya and Theo follow the clues from a New York renovation job to the team behind Claude Code.
