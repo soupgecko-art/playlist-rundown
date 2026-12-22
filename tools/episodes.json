@@ -710,5 +710,26 @@
     "summary": "OpenAI’s Voyager programme gives selected teams early access to GPT-Ada. Would a chip designer like Tenstorrent get the same chance as AMD? Maya follows an editable wooden duck, the experimental JavaScript engine JillClimb and a galaxy in the Hubble Deep Field to see what outsiders can do with the results. Plus an AI wedding, Google’s Antigravity Agent View, Strategy’s bitcoin purchase and the Korean won stablecoin that Kakao Pay and Coinbase are exploring. Original editorial episode, 22 December 2026.",
     "shows": [],
     "published": "2026-12-21T20:40:00.575502+00:00"
+  },
+  "2026-12-22-evening-auto": {
+    "title": "The Claude Anthropic Keeps for Itself",
+    "summary": "A developer asks whether the next Claude will still help with a project. The answer raises a bigger question. Who gets to use the best AI tools to build a better AI? Maya and Theo follow the clues that led to Ozempic, unpack what Bitcoin traders read into Adam Back’s smiley face and ask how Nvidia can help its own customers borrow. Plus, the curiosity researcher who refuses to listen to his own interview.\n\nWorth hearing in full\nOdd Lots - Adam Tooze on the 20th Anniversary of Wages of Destruction\nStart around 15:46. Hear Adam Tooze reconstruct a wartime decision from an urgent request for numbers, then challenge the way historians describe who ran the economy. https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction\n\nLatent Space: The AI Engineer Podcast - How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed\nStart around 13:15. Basil Chatha presses Jared Friedman on whether Y Combinator competes with its own founders. Stay for the virtual investor in a café and the five companies behind it. https://latent.space/p/yc-ai Headlines: 0:00–3:28; deeper conversations follow.",
+    "shows": [
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: Why Anthropic Won't Let You Use Its Most Powerful Claude",
+      "How We Got Here with NLW: How Ozempic Finally Solved Obesity",
+      "Milk Road Crypto: Bitcoin Was Born From a Financial Crisis - AI Could Trigger Its Next Big Moment",
+      "ReThinking: What prevents curiosity and how to promote it George Loewenstein",
+      "The Wolf Of All Streets: The Daily Wolf | Bitcoin is about to do something it has never done",
+      "Wealthion - Be Financially Resilient: The Fed Mistake That Could Hit Stocks in 2027 | Andrew Sarna",
+      "CoinDesk Podcast Network: How Tokenization Reshapes the Capital Markets; AI Agents Start Trading for Retail",
+      "Decrypt News: FOMO HOUR - Adam Back Spooks Bitcoiners",
+      "Bankless: Is the Government Going to Ban Open Weight Models? | Jacob Robinson",
+      "Latent Space: The AI Engineer Podcast: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "Bitcoin for Millennials: Why Bitcoin Is the Weapon for the Coming Cyber War | Lucas Maddy | BFM311",
+      "The Intelligence from The Economist: Perfect pitch: top stories of the year",
+      "Odd Lots: Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "Real Vision: Finance & Investing: Forget the Fed! Why You Have To Watch Nvidia w/ Andreas Steno & Mikkel Rosenvold | Macro Mondays"
+    ],
+    "published": "2026-12-22T09:59:47.130342+00:00"
   }
 }
