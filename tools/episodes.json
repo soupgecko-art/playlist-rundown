@@ -811,5 +811,20 @@
       "Global News Podcast: Netherlands bans Meta smart glasses"
     ],
     "published": "2026-12-26T17:07:55.270429+00:00"
+  },
+  "2026-12-27-evening-auto": {
+    "title": "What an AI’s False Alarm Can Tell You",
+    "summary": "The model got the answer honestly. So why did the cheating alarm go off? Maya and Theo follow Daniel Balsam as he rewinds a Kimi K3 test to the moment the alarm sounded. Two AI agents agree to roll back a change and mean different things. Laura Shin asks Nadim Kobeissi what the public ought to know when the evidence is under wraps. David Hoffman puts a condition on his Bitcoin forecast and explains why he trusts Venice to keep retiring VVV tokens. Shawn O’Malley’s itchy dog tests his faith in Zoetis. On The Dissenter, Jan Baedke asks where an animal ends and its microbes begin. We finish with the keyboard Hunter can use to tell his mum something in private. Eight shows for Sunday, 27 December 2026.\n\nWorth hearing in full\nLatent Space: The AI Engineer Podcast - Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO\nStart around 1:03:58. Hear Daniel Balsam explain how they replayed an apparently honest answer, then listen for the limits he puts on interpreting the result. https://latent.space/p/goodfire-2\n\nGlobal News Podcast - The Happy Pod: The best stories of 2026\nStart around 20:00. Jessica Fletcher tells the restaurant story herself. Stay for the songs a dad made from his three-year-old’s stories. https://www.bbc.co.uk/programmes/p0pvm25h Headlines: 0:00–3:51; deeper conversations follow.",
+    "shows": [
+      "Latent Space: The AI Engineer Podcast: Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "Unchained: Can You Trust Claude's 222 Cryptography Notes? This Auditor Found False Results",
+      "Bankless: 6 Crypto Predictions for 2027 | David Hoffman",
+      "The Dissenter: #1350 Jan Baedke: The Organism in Evolutionary Biology",
+      "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network: TIP872: Zoetis (ZTS): The World's Biggest Pet Drugmaker At 13 Times Earnings: Broken Moat Or Bargain? w/ Daniel Mahncke & Shawn O'Malley",
+      "Global News Podcast: The Happy Pod: The best stories of 2026",
+      "TED Talks Daily: The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "Super Data Science: ML & AI Podcast with Jon Krohn: 1056: In Case You Missed It in November 2026"
+    ],
+    "published": "2026-12-27T13:34:36.534143+00:00"
   }
 }
