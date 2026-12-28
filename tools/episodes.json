@@ -826,5 +826,60 @@
       "Super Data Science: ML & AI Podcast with Jon Krohn: 1056: In Case You Missed It in November 2026"
     ],
     "published": "2026-12-27T13:34:36.534143+00:00"
+  },
+  "2026-12-25-evening-auto": {
+    "title": "What Would You Build With AI for Just One Person?",
+    "summary": "Christmas evening, 25 December 2026. Nufar Gaspar built a game to help her daughter study for a single English exam. Maya and Theo explore software made for an audience of one, who actually wants to hedge a bet and what holds up a new power supply. Pablo Torre finds a way to make insurance paperwork riveting. A retirement researcher asks how to plan for time when you don't know how much you've got. Twelve shows in this edition.\n\nWorth hearing in full\nLatent Space: The AI Engineer Podcast - The Death of Human Code Review? — Greptile CEO Daksh Gupta\nStart around 59:20. Hear Daksh Gupta clarify what his numbers measure mid-conversation, then wrestle with who can explain what a coding agent meant to do. https://latent.space/p/greptile\n\nThe Rational Reminder Podcast - The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud) | #441\nStart around 48:00. Listen to the advisers put their own fees on the table and describe the clients who argue for keeping the money invested. https://rationalreminder.libsyn.com/the-retirement-risks-canadians-arent-planning-for-pierre-carl-michaud-441 Headlines: 0:00–3:25; deeper conversations follow.",
+    "shows": [
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: 6 Things to Build With AI Before 2027",
+      "On The Brink with Castle Island: Weekly Roundup 12/25/26 (Anthropic's cryptography notes, Waystone vs. Hashstone, Kalshi's hedgers that weren't) (EP.756)",
+      "The Wolf Of All Streets: The Daily Wolf | What REALLY went wrong with Crypto in 2026?",
+      "Milk Road Crypto: Bitcoin Hasn’t Looked This Cheap Since 2022 - Is the Worst Over?",
+      "Latent Space: The AI Engineer Podcast: The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "Global News Podcast: Netherlands bans Meta smart glasses",
+      "The Rational Reminder Podcast: The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud) | #441",
+      "Full Story: Time travel is possible. Here’s how",
+      "Odd Lots: How Pablo Torre Transformed Sports Media",
+      "The Jordan Harbinger Show: 1436: Bitter Banter with Buddy Makes Job Future Muddy | Feedback Friday",
+      "Macro Voices: MacroVoices #564 Nat Bullard: Energy Markets 2027 Outlook",
+      "The Foundr Podcast with Nathan Chan: 742: I Sold Toothpaste on Etsy as a Side Hustle - Now it’s an 8-Figure Brand"
+    ],
+    "published": "2026-12-28T16:55:50.731524+00:00"
+  },
+  "2026-12-26-morning-maya": {
+    "title": "Can You Keep AI Local? A Nine-Year-Old Gaming Card Gets a New Job",
+    "summary": "Sameer Manek used Claude to get a new AI model running on a graphics card from 2017. Maya asks which jobs you could bring back to your own computer and who decides when a phone app sends work to the cloud. Plus Japan’s draft AI budget and Bitcoin’s Christmas options settlement. Original solo episode, 26 December 2026.",
+    "shows": [],
+    "published": "2026-12-28T16:55:51.731524+00:00"
+  },
+  "2026-12-27-morning-maya": {
+    "title": "When AI Shops for You, Who Picks the Shortlist?",
+    "summary": "Amazon already supplies product suggestions to an AI assistant called Instinct. Maya follows a pair of running shoes from a text message to the checkout, then looks at a simulated flight search where the fares stayed fixed but the recommendations changed. Plus Japan’s JPYSC yen stablecoin, the lawyers checking draft legislation in Washington and Simon Willison's datasette-sparklines plugin you can try in your browser with Datasette Lite. Original solo episode, 27 December 2026.",
+    "shows": [],
+    "published": "2026-12-28T16:55:52.731524+00:00"
+  },
+  "2026-12-28-morning-maya": {
+    "title": "When Should Your AI Interrupt You?",
+    "summary": "An AI agent sent Microsoft's Copilot chief four or five texts before he could answer. A reporter's assistants helped her keep track of school deadlines. Maya asks who gets to decide when an interruption is worth it and what happens when the assistant's owner sells ads. Plus Nvidia's Ohio guarantee, a nearly flat week for US Bitcoin funds and a local coding model that repeated one command 164 times. Original solo episode, 28 December 2026.",
+    "shows": [],
+    "published": "2026-12-28T16:55:53.731524+00:00"
+  },
+  "2026-12-28-evening-auto": {
+    "title": "The Riding Boot Reebok Passed On",
+    "summary": "Monday evening, 28 December 2026. Beth Cross had spent a fortune on the parts of a riding boot a customer couldn't see. An investor sketched an ad on a napkin. Maya and Theo follow the story of Ariat, look at who got a say in AI this year, ask what a buyer's market means when the buyers are missing and hear what happened when researchers paid people to stick to a gym routine. Eleven shows in this edition.\n\nWorth hearing in full\n10% Happier with Dan Harris - Make a Resolution That Lasts: The New Science of Habit Change | Katy Milkman\nStart around 1:00:00. Hear Katy Milkman work through the gym result that surprised her, then listen for Dan Harris testing his own rule about missing twice. https://05620661-2103-4fe0-9ab9-92bfc4d9cf22.libsyn.com/make-a-resolution-that-lasts-the-new-science-of-habit-change-katy-milkman Headlines: 0:00–8:50; deeper conversations follow.",
+    "shows": [
+      "Natalie Brunell's Coin Stories: News Block: Bitcoin Faces a Historic First, Tom Lee’s $188M Pay Deal & the Coinbase Christmas Theft",
+      "The AI Daily Brief: Artificial Intelligence News and Analysis: The 10 Most Important AI Stories of 2026",
+      "The Wolf Of All Streets: Bitcoin's Quantum Risk Is Really An AI Problem | John D'Agostino",
+      "10% Happier with Dan Harris: Make a Resolution That Lasts: The New Science of Habit Change | Katy Milkman",
+      "The Diary Of A CEO with Steven Bartlett: Dopamine Detox: How To Fix Your Dopamine in 30 Days | Dr Anna Lembke",
+      "Global News Podcast: Trump won't sign, or veto, China AI chip bill",
+      "The Elephant In The Room Property Podcast | Inside Australian Real Estate: Buying Property in 2027: Opportunity or False Confidence?",
+      "TED Talks Daily: Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+      "Modern Wisdom: 17 Lessons For 2027 - #1195",
+      "Full Story: Why Woke 2.0 is taking on Trump and establishment politics | Nesrine Malik | Radical Thinking with Aditya Chakrabortty",
+      "How I Built This with Guy Raz: Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand"
+    ],
+    "published": "2026-12-28T16:55:54.731524+00:00"
   }
 }
