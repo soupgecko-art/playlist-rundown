@@ -15,7 +15,19 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
-<lastBuildDate>Wed, 30 Dec 2026 10:05:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:57:05 +0000</lastBuildDate>
+<item>
+<title>Who Gets to Say No to AI Training?</title>
+<description>The New York Times reports that SpaceX engineers used Claude’s answers to train Grok. Elon Musk gives his account of why access was briefly cut off. Australian composer Antony Partos has a different problem. How do you opt out of AI training when someone else distributes the show your music is in? Maya finds a clue in a Norwegian library. Plus Donald Trump’s posts, single-stock perpetuals, the Fed minutes and Simon Willison’s 3D printing experiment. Original solo episode, 31 December 2026. The feature starts at 6:10.</description>
+<content:encoded><![CDATA[<p>The New York Times reports that SpaceX engineers used Claude’s answers to train Grok. Elon Musk gives his account of why access was briefly cut off. Australian composer Antony Partos has a different problem. How do you opt out of AI training when someone else distributes the show your music is in? Maya finds a clue in a Norwegian library. Plus Donald Trump’s posts, single-stock perpetuals, the Fed minutes and Simon Willison’s 3D printing experiment. Original solo episode, 31 December 2026. The feature starts at 6:10.</p>]]></content:encoded>
+<itunes:summary>The New York Times reports that SpaceX engineers used Claude’s answers to train Grok. Elon Musk gives his account of why access was briefly cut off. Australian composer Antony Partos has a different problem. How do you opt out of AI training when someone else distributes the show your music is in? Maya finds a clue in a Norwegian library. Plus Donald Trump’s posts, single-stock perpetuals, the Fed minutes and Simon Willison’s 3D printing experiment. Original solo episode, 31 December 2026. The feature starts at 6:10.</itunes:summary>
+<enclosure url="https://soupgecko-art.github.io/playlist-rundown/episodes/playlist-rundown-2026-12-31-morning-maya.mp3" length="14677101" type="audio/mpeg"/>
+<guid isPermaLink="false">playlist-rundown-2026-12-31-morning-maya</guid>
+<pubDate>Wed, 30 Dec 2026 20:57:04 +0000</pubDate>
+<itunes:duration>1223</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>The Night the AI Waited for Permission</title>
 <description>Nathaniel Whittemore went to sleep expecting eight hours of animation work to be ready by morning. His computer had a question. Maya and Theo ask when talking to a machine saves time, then put The Chopping Block’s predictions to the test. Plus Ethereum’s plans for your wallet, a Bitcoin forecaster’s missed call, the $100 test before a home deposit and the team that built a calendar back to the Big Bang and passed on eBay.
