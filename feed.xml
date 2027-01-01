@@ -15,7 +15,34 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
-<lastBuildDate>Fri, 01 Jan 2027 10:07:42 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 20:46:22 +0000</lastBuildDate>
+<item>
+<title>What Left Your Computer When You Said Hello?</title>
+<description>A researcher typed “hi” into Codex. The agent changed nothing, yet OpenAI’s analytics received work already in the folder. Maya follows a Claude chat title to fraud prevention company Sift and asks how you can tell what a privacy setting actually stops. Plus Coinbase puts an end date on perpetuals, Grok 5 gets a cost test, and a father and son build a train simulator. Original solo episode, 2 January 2027.
+
+Pune Metro simulator — https://metro-sim.unmesh.dev/
+Hermes Agent and local transcription — https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3
+
+The feature starts at 6:44.</description>
+<content:encoded><![CDATA[<p>A researcher typed “hi” into Codex. The agent changed nothing, yet OpenAI’s analytics received work already in the folder. Maya follows a Claude chat title to fraud prevention company Sift and asks how you can tell what a privacy setting actually stops. Plus Coinbase puts an end date on perpetuals, Grok 5 gets a cost test, and a father and son build a train simulator. Original solo episode, 2 January 2027.
+
+Pune Metro simulator — https://metro-sim.unmesh.dev/
+Hermes Agent and local transcription — https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3
+
+The feature starts at 6:44.</p>]]></content:encoded>
+<itunes:summary>A researcher typed “hi” into Codex. The agent changed nothing, yet OpenAI’s analytics received work already in the folder. Maya follows a Claude chat title to fraud prevention company Sift and asks how you can tell what a privacy setting actually stops. Plus Coinbase puts an end date on perpetuals, Grok 5 gets a cost test, and a father and son build a train simulator. Original solo episode, 2 January 2027.
+
+Pune Metro simulator — https://metro-sim.unmesh.dev/
+Hermes Agent and local transcription — https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3
+
+The feature starts at 6:44.</itunes:summary>
+<enclosure url="https://soupgecko-art.github.io/playlist-rundown/episodes/playlist-rundown-2027-01-02-morning-maya.mp3" length="14822541" type="audio/mpeg"/>
+<guid isPermaLink="false">playlist-rundown-2027-01-02-morning-maya</guid>
+<pubDate>Fri, 01 Jan 2027 20:46:21 +0000</pubDate>
+<itunes:duration>1235</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>The app that crashed, the Fed’s borrowed number and Bitcoin at $58,000 twice</title>
 <description>Dan Shipper kept the bug that beat him. Now he gives it to every new AI model. Maya and Theo follow an apparent banking discrepancy back to Lou Crandall’s own office and ask what Matt Crosby missed when Bitcoin hit the same price twice. On MacroVoices, guest Vincent Deluard and co-host Louis-Vincent Gave weigh who would pay for a weaker euro. Plus the job Swyx helped invent, Airbnb’s detour into cereal and a trip to Vienna that couldn’t wait.

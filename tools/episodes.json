@@ -980,5 +980,11 @@
       "Macro Voices: MacroVoices #565 Vincent Deluard: French Debt Crisis--Existential Threat to the EU?"
     ],
     "published": "2027-01-01T10:07:39.932916+00:00"
+  },
+  "2027-01-02-morning-maya": {
+    "title": "What Left Your Computer When You Said Hello?",
+    "summary": "A researcher typed “hi” into Codex. The agent changed nothing, yet OpenAI’s analytics received work already in the folder. Maya follows a Claude chat title to fraud prevention company Sift and asks how you can tell what a privacy setting actually stops. Plus Coinbase puts an end date on perpetuals, Grok 5 gets a cost test, and a father and son build a train simulator. Original solo episode, 2 January 2027.\n\nPune Metro simulator — https://metro-sim.unmesh.dev/\nHermes Agent and local transcription — https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3\n\nThe feature starts at 6:44.",
+    "shows": [],
+    "published": "2027-01-01T20:46:21.112934+00:00"
   }
 }
